@@ -1,3 +1,29 @@
 node_modules/
 dist/
 .DS_Store
+
+# Python backend
+backend/.venv/
+backend/__pycache__/
+backend/*.py[cod]
+backend/books.sqlite3
+
+# Frontend
+app/node_modules/
+app/dist/
+
+# Environment and system files
+.env
+.env.*
+!.env.example
+.DS_Store
+# Python backend
+backend/.venv/
+backend/__pycache__/
+backend/*.py[cod]
+backend/books.sqlite3
+
+# Environment files
+.env
+.env.*
+!.env.example
